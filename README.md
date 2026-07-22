@@ -1,6 +1,6 @@
-# ⚡ ```diff
-# + ─── Cyber Security Researcher | Red Team Operator | Tool Developer ───
-# ```
+# ⚡ About me 
+# 
+#
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=800&lines=Initializing+Secure+Connection...;Access+Level:+Red+Team+Operator;%F0%9F%94%92+Cybersecurity+Researcher+%7C+Tool+Developer;%F0%9F%9B%A1%EF%B8%8F+Penetration+Tester+%7C+Exploit+Developer;%F0%9F%90%9B+Bug+Hunter+%7C+Malware+Analyst;%F0%9F%92%BB+Building+Next-Gen+Security+Tools;Always+Learning.+Always+Hacking.+%F0%9F%92%80" alt="Typing SVG" />
